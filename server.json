@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.producttaste/producttaste",
+  "title": "Product Taste",
+  "description": "Teaches coding agents good design: plans, finished parts, exact sizes, and a check of the page.",
+  "version": "1.2.0",
+  "websiteUrl": "https://producttaste.app/agents",
+  "icons": [
+    {
+      "src": "https://producttaste.app/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://producttaste.app/mcp"
+    }
+  ]
+}
