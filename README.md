@@ -20,6 +20,8 @@ claude mcp add --transport http producttaste https://producttaste.app/mcp
 
 One try each with the same smaller model, on December 29, 2026, and nobody touched the pages. With a larger model the two were closer.
 
+Three more pages, whole and side by side, with how we tested and what we’d still fix: https://producttaste.app/agents/side-by-side
+
 ## The facts
 
 - Address: https://producttaste.app/mcp (streamable HTTP, no account, no key)
