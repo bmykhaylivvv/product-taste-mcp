@@ -2,7 +2,7 @@
 
 The website: https://producttaste.app/agents
 
-> Product Taste MCP is a free server that teaches coding agents good design. It plans the redesign, hands over finished parts, checks the page and says what to fix.
+> Product Taste MCP is a free server that teaches coding agents good design. It shows three directions, hands over finished parts, checks the page and says what to fix.
 
 Free, with no account and no key. One line connects it to Claude Code:
 
@@ -18,7 +18,7 @@ claude mcp add --transport http producttaste https://producttaste.app/mcp
 | --- | --- |
 | <img src="https://producttaste.app/climb/bikes-without.webp" alt="A cream page whose headline ends in orange italics, with four facts in a row and four equal cards." width="420"> | <img src="https://producttaste.app/climb/bikes-with.webp" alt="A light green page with one large bicycle, half rusty and half new, and a dashed line that follows the box through four weeks." width="420"> |
 
-One try each with the same smaller model, on December 29, 2026, and nobody touched the pages. With a larger model the two were closer.
+One try each with the same smaller model and an earlier version of the server, on December 29, 2026, and nobody touched the pages. With a larger model the two were closer.
 
 Three more pages, whole and side by side, with how we tested and what we’d still fix: https://producttaste.app/agents/side-by-side
 
@@ -77,7 +77,7 @@ https://producttaste.app/mcp
 
 ### Before it builds
 
-- `plan_redesign`: Plan a redesign. One clear direction for your product: the first screen, colors, fonts, sizes, and three real screens to look at. For example: “Redesign our landing page.”
+- `plan_redesign`: Plan a redesign. Three different directions for your product, each with a picture and an idea from its own field. Pick one, and your agent gets the colors, fonts, sizes and finished screens to measure itself against. For example: “Redesign our landing page.”
 - `find_screens`: Find screens to learn from. Screens of real products that do one thing very well, with what to notice. For example: “Show me calm screens with a lot of data.”
 - `find_components`: See how others built it. Real pricing tables, menus, forms and more, with their type, colors and sizes measured. For example: “How do good products show three plans?”
 - `suggest_fonts`: Suggest fonts. Free fonts that fit your product, how to set them, and where each one fails. For example: “Which font fits a bakery?”
@@ -86,7 +86,7 @@ https://producttaste.app/mcp
 ### While it builds
 
 - `find_parts`: Get finished parts. Complete pieces such as a date picker, a chart or a list of files. They work on phones and take on your colors and fonts. For example: “Add a date picker for hotel nights.”
-- `design_guide`: Look up exact sizes. How large, how far apart and how fast, for phones and wide screens. For example: “How tall should this button be?”
+- `design_guide`: Look up exact sizes. How large, how far apart and how fast, for phones and wide screens. Also a small photo studio that turns a few lines into a picture with true light and shadow. For example: “How tall should this button be?”
 - `ux_guide`: Look up how it should behave. How forms, dates, search, tables, waits and risky buttons should work, each rule with the case or study behind it. For example: “We need a sign-up form with a birthday.”
 - `text_hierarchy`: Order the text. Which text should lead, which should step back, and by how much. For example: “Everything here looks equally important.”
 
@@ -127,11 +127,11 @@ Yes. You need no account, no key and no card. Up to 40 requests a minute and 600
 
 ### How does it stop a page from looking AI-made?
 
-Agents fall back on the average of everything they’ve seen. Here, your agent gets one clear direction before it writes code, and takes finished parts instead of drawing them from memory. Then the check looks for 37 habits that give such pages away, and your agent fixes the worst ones first.
+Agents fall back on the average of everything they’ve seen. Here, your agent sees three directions with pictures before it writes code, and builds on an idea that belongs to your product. It puts its own page beside finished ones and says what’s weaker. Then the check looks for 37 habits that give such pages away, and your agent fixes the worst ones first.
 
 ### Will it replace the design I already have?
 
-No. If your project has its own fonts, colors and components, those stay, and everything new is fitted to them. Without a design of your own, you get a complete direction to start from.
+No. If your project has its own fonts, colors and components, those stay, and everything new is fitted to them. Without a design of your own, you choose one of three directions to start from.
 
 ### How is it different from a component library?
 

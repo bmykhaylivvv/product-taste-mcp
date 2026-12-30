@@ -3,7 +3,7 @@
   "name": "app.producttaste/producttaste",
   "title": "Product Taste",
   "description": "Teaches coding agents good design: plans, finished parts, exact sizes, and a check of the page.",
-  "version": "1.2.0",
+  "version": "2.0.0",
   "websiteUrl": "https://producttaste.app/agents",
   "icons": [
     {
